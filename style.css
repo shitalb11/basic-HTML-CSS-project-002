@@ -1,0 +1,27 @@
+body{
+    height: 100%;
+    color: white;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+}
+p{
+    font-size: 8rem;
+}
+p1{
+    font-size: 5rem;
+}
+span{
+    display: inline-block;
+    animation: rotateY 3s linear infinite;
+    color: red;
+}
+@keyframes rotateY{
+    0%{
+        transform: rotateY(0deg);
+    }
+    100%{
+        transform: rotateY(360deg);
+    }
+}
